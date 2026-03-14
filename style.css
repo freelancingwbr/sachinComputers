@@ -1,0 +1,474 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f7fc;
+  color: #1e2a3a;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+/* Header with name and tagline */
+.hero {
+  background: linear-gradient(145deg, #0b2b4f 0%, #123b6e 100%);
+  color: white;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 20px rgba(0,20,40,0.2);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-shadow: 3px 3px 0 #1f4e8c;
+}
+
+.hero h1 i {
+  color: #ffc857;
+  margin-right: 12px;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  margin-top: 0.5rem;
+  opacity: 0.95;
+}
+
+.owner-badge {
+  display: inline-block;
+  margin-top: 1.2rem;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(4px);
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 500;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.owner-badge i {
+  color: #ffd966;
+  margin-right: 8px;
+}
+
+.separator {
+  font-weight: 300;
+  margin: 0 6px;
+  opacity: 0.7;
+}
+
+/* Main container */
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 25px 40px;
+}
+
+/* Section headings */
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+  color: #0b2b4f;
+}
+
+.section-title:after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 70px;
+  height: 4px;
+  background: #ff8c42;
+  border-radius: 4px;
+}
+
+.subhead {
+  margin-bottom: 2rem;
+  color: #3a4e6b;
+  font-size: 1.1rem;
+}
+
+.subhead i {
+  margin-right: 8px;
+}
+
+/* Service / product grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin: 40px 0 30px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 24px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 15px 30px -10px rgba(0, 30, 60, 0.15);
+  transition: all 0.25s ease;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 40px -12px #0b2b4f66;
+  border-color: #ffc85780;
+}
+
+.service-icon {
+  font-size: 3.2rem;
+  background: linear-gradient(45deg, #0b2b4f, #1f5e9e);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 1.2rem;
+}
+
+.service-card h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1e2a3a;
+}
+
+.service-card p {
+  color: #2f405c;
+  font-weight: 400;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  background: #f0f7ff;
+  color: #0f3d6b;
+  padding: 0.3rem 1rem;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: inline-block;
+  border-left: 4px solid #ff8c42;
+}
+
+/* Printer toner row */
+.printer-toner-row {
+  background: white;
+  border-radius: 30px;
+  padding: 25px 30px;
+  margin: 40px 0 30px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #eaeef5;
+}
+
+.toner-info h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #163a5c;
+  margin-bottom: 5px;
+}
+
+.toner-info i {
+  color: #ff8c42;
+  margin-right: 10px;
+}
+
+.toner-info p {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #2f405c;
+}
+
+.toner-items {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.toner-item {
+  background: #f4f9ff;
+  border-radius: 60px;
+  padding: 0.8rem 1.8rem;
+  font-weight: 500;
+  font-size: 1.2rem;
+  box-shadow: inset 0 2px 5px #cbd6e4, 0 5px 10px #afc1d6;
+  color: #102b44;
+}
+
+.toner-item i {
+  margin-right: 10px;
+  color: #d64933;
+}
+
+/* Contact section */
+.contact-owner {
+  background: linear-gradient(125deg, #ffffff 0%, #eaf0f9 100%);
+  border-radius: 50px 50px 30px 30px;
+  padding: 40px 30px;
+  margin: 50px 0 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,20,40,0.2);
+  border: 2px solid white;
+}
+
+.contact-owner h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #0b2b4f;
+}
+
+.contact-owner h2 i {
+  color: #ff8c42;
+}
+
+.owner-name {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #b53b2d, #f57c42);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+  margin: 0.3rem 0 0.8rem;
+  letter-spacing: 1px;
+}
+
+.quote {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0 15px;
+}
+
+.btn {
+  padding: 1.1rem 2.8rem;
+  border-radius: 50px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.2s;
+  box-shadow: 0 12px 20px -10px rgba(0,0,0,0.2);
+  border: 2px solid transparent;
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: white;
+}
+
+.btn-whatsapp:hover {
+  background: #20b859;
+  transform: scale(1.02);
+  box-shadow: 0 18px 25px -8px #25d36680;
+}
+
+.btn-call {
+  background: #1e2a3a;
+  color: white;
+}
+
+.btn-call:hover {
+  background: #0b1a2b;
+  transform: scale(1.02);
+}
+
+.btn-email {
+  background: #ff8c42;
+  color: white;
+}
+
+.btn-email:hover {
+  background: #e6732a;
+}
+
+.btn i {
+  font-size: 1.8rem;
+}
+
+/* Address block */
+.address-block {
+  background: rgba(255, 140, 66, 0.08);
+  padding: 20px 25px;
+  border-radius: 20px;
+  max-width: 500px;
+  margin: 30px auto 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-align: left;
+  border-left: 5px solid #ff8c42;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.address-block i {
+  font-size: 2.2rem;
+  color: #ff8c42;
+  background: white;
+  padding: 12px;
+  border-radius: 50%;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.address-block div {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #1e2a3a;
+}
+
+.address-block strong {
+  color: #0b2b4f;
+  font-size: 1.2rem;
+}
+
+.small-note {
+  color: #3d506e;
+  margin-top: 20px;
+  font-size: 1rem;
+}
+
+.small-note i {
+  color: #ff8c42;
+}
+
+/* Visit card */
+.visit-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+  background: #132e4a;
+  color: white;
+  padding: 30px 40px;
+  border-radius: 100px 100px 30px 30px;
+  margin: 40px 0 0;
+  align-items: center;
+}
+
+.visit-card .shop-name {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.visit-card .shop-name i {
+  color: #ffc857;
+}
+
+.owner-tag {
+  background: #ffc107;
+  color: #1e2a3a;
+  border-radius: 40px;
+  padding: 0.7rem 1.8rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.contact-info {
+  display: flex;
+  gap: 20px;
+  font-size: 1.2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.contact-info span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Footer note */
+.footer-note {
+  text-align: center;
+  margin-top: 30px;
+  color: #345073;
+  opacity: 0.9;
+}
+
+.footer-note i {
+  color: #25d366;
+}
+
+.footer-note .fa-map-marker-alt {
+  color: #ff8c42;
+  margin-top: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hero h1 { 
+    font-size: 2.2rem; 
+  }
+  
+  .btn { 
+    padding: 0.9rem 1.8rem; 
+    font-size: 1.2rem; 
+  }
+  
+  .toner-item { 
+    font-size: 1rem; 
+    padding: 0.5rem 1.2rem; 
+  }
+  
+  .contact-owner h2 { 
+    font-size: 2rem; 
+  }
+  
+  .owner-name { 
+    font-size: 1.6rem; 
+  }
+  
+  .visit-card {
+    border-radius: 50px 50px 30px 30px;
+    padding: 25px 20px;
+    gap: 20px;
+  }
+  
+  .visit-card .shop-name {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 550px) {
+  .address-block {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 15px;
+  }
+  
+  .address-block i {
+    margin-bottom: 5px;
+  }
+  
+  .printer-toner-row {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .toner-items {
+    justify-content: center;
+  }
+}
